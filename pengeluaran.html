@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pengeluaran Musjid Baitur Rohim</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">🕌 MASJID BAITUR ROHIM</div>
+
+  <div class="menu">
+	<a href="index.html">Dashboard</a>
+    <a href="infak.html">Infak</a>
+    <a href="pengeluaran.html" class="active">Pengeluaran</a>
+    <a href="material.html">Material</a>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<header class="header">
+  <h1>LAPORAN PENGELUARAN</h1>
+
+  <p>Pembangunan Masjid Baitur Rohim</p>
+  <p>Dusun Cangkringan Desa Pacewetan Kecamatan Pace</p>
+</header>
+
+<div class="container">
+
+  <h2>💸 Data Pengeluaran</h2>
+
+  <div class="table-wrapper">
+    <table>
+      <thead>
+		<tr>
+			<th>No</th>
+			<th>Tanggal</th>
+			<th>Keterangan</th>
+			<th>Jumlah</th>
+			<th>Foto Nota</th>
+		</tr>
+		</thead>
+      <tbody id="dataPengeluaran"></tbody>
+    </table>
+  </div>
+
+  <div class="total-donatur">
+    Total Pengeluaran:
+    Rp <span id="totalPengeluaran">0</span>
+  </div>
+<div class="back-button">
+<a href="index.html">← Kembali ke Dashboard</a>
+</div>
+</div>
+
+<footer class="footer">
+  © 2026 Panitia Pembangunan Masjid Baitur Rohim
+</footer>
+
+<script src="pengeluaran.js"></script>
+
+</body>
+</html>

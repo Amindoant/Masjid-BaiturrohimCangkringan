@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Keuangan Pembangunan Masjid Baitur Rohim</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+  <div class="logo">
+    🕌 MASJID BAITUR ROHIM
+  </div>
+
+  <div class="menu">
+    <a href="index.html" class="active">Dashboard</a>
+    <a href="infak.html">Infak</a>
+    <a href="pengeluaran.html">Pengeluaran</a>
+    <a href="material.html">Material</a>
+	
+  </div>
+
+</nav>
+
+<!-- HEADER -->
+<header class="header">
+  <h1>LAPORAN KEUANGAN PEMBANGUNAN MASJID BAITUR ROHIM</h1>
+  <h2>Dusun Cangkringan Desa Pacewetan Kecamatan Pace</h2>
+</header>
+
+<div class="container">
+
+  <div class="dashboard-grid">
+
+  <div class="card pemasukan" onclick="window.location.href='infak.html'">
+    <h2>Total Pemasukan</h2>
+    <h1>Rp <span id="totalMasuk">0</span></h1>
+	<small>Lihat Detail →</small>
+  </div>
+
+  <div class="card pengeluaran" onclick="window.location.href='pengeluaran.html'">
+    <h2>Total Pengeluaran</h2>
+    <h1>Rp <span id="totalKeluar">0</span></h1>
+	<small>Lihat Detail →</small>
+  </div>
+
+  <div class="card saldo">
+    <h2>Sisa Saldo</h2>
+    <h1>Rp <span id="saldoAkhir">0</span></h1>
+  </div>
+  
+<div class="card material-donasi"
+     onclick="window.location.href='material.html'">
+
+    <h2>🧱 Sumbangan Material</h2>
+
+    <p>
+        Klik di sini untuk melihat daftar material yang telah disumbangkan warga.
+    </p>
+	<small>Lihat Detail →</small>
+</div>
+
+</div>
+<div class="dashboard-grid">
+    <div class="card donasi-card">
+
+        <div class="donasi-icon">💚</div>
+
+        <h2>Donasi Pembangunan Masjid Baitur Rohim</h2>
+
+        <p class="donasi-text">
+            Untuk donasi uang maupun material, silakan menghubungi:
+        </p>
+
+        <div class="kontak-list">
+            <div> 
+			<a class="wa-btn" href="https://wa.me/6281249950027" target="_blank">
+             💬 Hubungi Pak Fathur
+			</a>
+			</div>
+
+			<div>
+			<a class="wa-btn" href="https://wa.me/6285854015893" target="_blank">
+             💬 Hubungi Mas Fikri
+			</a>
+			</div>
+
+		
+        </div>
+
+        <hr>
+
+        <div class="rekening-title">
+            Nomor Rekening BRI
+        </div>
+
+        <div class="rekening">
+            xxxxxxxx
+        </div>
+
+        <p class="transfer-text">
+            Untuk transfer dana, bisa langsung ke nomor rekening di atas dan Mohon konfirmasi dengan klik hubungi
+        </p>
+
+        <p class="doa">
+            Jazakumullah khairan katsiran 🤲
+        </p>
+
+    </div>
+
+</div>
+
+<footer class="footer">
+  © 2026 Panitia Pembangunan Masjid Baitur Rohim
+</footer>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

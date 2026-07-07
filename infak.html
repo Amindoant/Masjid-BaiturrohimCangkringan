@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Laporan Keuangan Infak MASJID BAITUR ROHIM</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+  <div class="logo">
+    🕌 MASJID BAITUR ROHIM
+  </div>
+  <div class="menu">
+    <a href="index.html">Dashboard</a>
+    <a href="infak.html" class="active">Infak</a>
+    <a href="pengeluaran.html">Pengeluaran</a>
+    <a href="material.html">Material</a>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<header class="header">
+
+  <h1>LAPORAN KEUANGAN INFAK</h1>
+
+  <p>Pembangunan Masjid Baitur Rohim</p>
+
+  <p>Dusun Cangkringan Desa Pacewetan Kecamatan Pace</p>
+
+  <span id="periode">
+  Periode: -
+  </span>
+
+</header>
+
+<div class="container">
+
+  <button onclick="loadData()" class="btn-refresh">
+    🔄 Refresh Data
+  </button>
+
+  <!-- DATA INFAK -->
+  <h2>📊 Data Infak</h2>
+
+  <div class="table-wrapper">
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Tanggal</th>
+          <th>Keterangan</th>
+          <th>Jumlah</th>
+          <th>Bukti</th>
+        </tr>
+      </thead>
+
+      <tbody id="dataTransfer"></tbody>
+
+    </table>
+
+  </div>
+
+  <div class="total-infak">
+    Total Infak Transfer:
+    Rp <span id="totalTransfer">0</span>
+  </div>
+
+  <!-- Cash -->
+  <h2></h2>
+
+  <div class="table-wrapper">
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Tanggal</th>
+          <th>Keterangan</th>
+          <th>Jumlah</th>
+          <th>Bukti</th>
+        </tr>
+      </thead>
+
+      <tbody id="dataCash"></tbody>
+
+    </table>
+
+  </div>
+
+  <div class="total-donatur">
+    Total Infak Tunai:
+    Rp <span id="totalCash">0</span>
+  </div>
+
+  <!-- GRAND TOTAL -->
+  <div class="grand-total">
+    TOTAL KESELURUHAN:
+    Rp <span id="grandTotal">0</span>
+  </div>
+<div class="back-button">
+<a href="index.html">← Kembali ke Dashboard</a>
+</div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  © 2026 Panitia Pembangunan Masjid Baitur Rohim
+
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
